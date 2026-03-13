@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/leavesystem/static/css/main.60c21bbc.css",
+    "main.js": "/leavesystem/static/js/main.4b421998.js",
+    "static/js/453.470c3363.chunk.js": "/leavesystem/static/js/453.470c3363.chunk.js",
+    "index.html": "/leavesystem/index.html",
+    "main.60c21bbc.css.map": "/leavesystem/static/css/main.60c21bbc.css.map",
+    "main.4b421998.js.map": "/leavesystem/static/js/main.4b421998.js.map",
+    "453.470c3363.chunk.js.map": "/leavesystem/static/js/453.470c3363.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.60c21bbc.css",
+    "static/js/main.4b421998.js"
+  ]
+}
