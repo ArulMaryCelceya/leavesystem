@@ -38,7 +38,7 @@ export default function Register() {
     e.preventDefault();
     if (!validate()) return;
     const payload = { name: name.trim(), email: email.trim(), password, studentId: studentId.trim(), department: department.trim() };
-    const user = await register(payload);
+    await register(payload);
     nav("/student", { replace: true });
   }
 

@@ -1,4 +1,5 @@
 {
+  "homepage": "https://arulmarycelceya.github.io/LeaveMangementSystem_website-react.js-",
   "name": "college-leave-management-system",
   "version": "1.0.0",
   "description": "",
@@ -9,6 +10,8 @@
     "client": "npm start --prefix client",
     "dev:server": "npm run dev --prefix server",
     "dev:client": "npm start --prefix client",
+    "predeploy": "npm run build --prefix client",
+    "deploy": "gh-pages -d client/build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
